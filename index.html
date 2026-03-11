@@ -1,22 +1,510 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Hello World – My Site</title>
-  <link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arun Sai Thunga | AI Engineer Portfolio</title>
+  <meta
+    name="description"
+    content="Portfolio of Arun Sai Thunga - AI Engineer specializing in LLMs, RAG, MLOps, Azure, and applied AI systems."
+  />
+  <link rel="stylesheet" href="style.css" />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+  />
 </head>
 <body>
-  <main>
-    <h1>Hello, world!</h1>
-    <p>This site is deployed with GitHub Pages.</p>
-    <button id="whoami">Click me</button>
+  <div class="cursor-glow"></div>
 
-    <script>
-      document.getElementById('whoami').addEventListener('click', () => {
-        alert('Hello from GitHub Pages ✨');
-      });
-    </script>
+  <header class="header" id="header">
+    <div class="container nav">
+      <a href="#home" class="logo">Arun<span>.</span></a>
+
+      <nav class="nav-menu" id="nav-menu">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-btn" aria-label="Toggle theme">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+        <button id="menuToggle" class="icon-btn mobile-only" aria-label="Open menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="home" class="hero section">
+      <div class="hero-bg"></div>
+      <div class="container hero-grid">
+        <div class="hero-text reveal">
+          <p class="eyebrow">AI Engineer • LLMs • RAG • MLOps</p>
+          <h1>Arun Sai Thunga</h1>
+          <h2>I build <span id="typing"></span></h2>
+          <p class="hero-description">
+            Applied AI engineer with hands-on experience in LLM systems, embeddings,
+            retrieval-augmented generation, prompt engineering, fine-tuning, and
+            production-grade AI pipelines.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">Explore Projects</a>
+            <a href="Thunga_CV.pdf" class="btn btn-secondary" target="_blank">Download CV</a>
+          </div>
+
+          <div class="socials">
+            <a href="mailto:arunsaikumar.t@gmail.com" aria-label="Email">
+              <i class="fa-solid fa-envelope"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/arunsaithunga/" target="_blank" aria-label="LinkedIn">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+            <a href="https://github.com/ArunSaiThunga" target="_blank" aria-label="GitHub">
+              <i class="fa-brands fa-github"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="profile-card glass">
+            <div class="profile-top">
+              <div class="status-dot"></div>
+              <span>Open to AI / LLM roles</span>
+            </div>
+
+            <div class="avatar-wrap">
+              <div class="avatar-ring"></div>
+              <div class="avatar">
+                <i class="fa-solid fa-brain"></i>
+              </div>
+            </div>
+
+            <div class="profile-content">
+              <h3>AI Engineer</h3>
+              <p>LLMs, RAG, Embeddings, Azure, AKS, Docker, Kubernetes</p>
+            </div>
+
+            <div class="mini-grid">
+              <div class="mini-card">
+                <span>Focus</span>
+                <strong>Applied GenAI</strong>
+              </div>
+              <div class="mini-card">
+                <span>Location</span>
+                <strong>Germany</strong>
+              </div>
+              <div class="mini-card">
+                <span>Domain</span>
+                <strong>Industrial AI</strong>
+              </div>
+              <div class="mini-card">
+                <span>Stack</span>
+                <strong>Python + Azure</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container stats">
+        <div class="stat-card reveal glass">
+          <h3 data-target="5">0</h3>
+          <p>Professional Roles</p>
+        </div>
+        <div class="stat-card reveal glass">
+          <h3 data-target="2">0</h3>
+          <p>Recent AI Projects</p>
+        </div>
+        <div class="stat-card reveal glass">
+          <h3 data-target="98">0</h3>
+          <p>Peak Model Accuracy</p>
+        </div>
+        <div class="stat-card reveal glass">
+          <h3 data-target="300">0</h3>
+          <p>Latency Benchmark (ms)</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-tag">About Me</p>
+          <h2>Turning AI research into deployable systems</h2>
+          <p>
+            I work at the intersection of machine learning engineering, LLM applications,
+            cloud deployment, and software systems. My work includes building backend AI
+            services, RAG pipelines, fine-tuning transformer models, evaluation workflows,
+            and deployment-ready infrastructure.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <article class="about-card glass reveal">
+            <div class="card-icon"><i class="fa-solid fa-robot"></i></div>
+            <h3>Applied LLM Engineering</h3>
+            <p>
+              Experience with LLM pipelines, embeddings, prompt engineering, vector
+              search, reranking, fine-tuning, and synthetic data workflows.
+            </p>
+          </article>
+
+          <article class="about-card glass reveal">
+            <div class="card-icon"><i class="fa-solid fa-cloud"></i></div>
+            <h3>Cloud & MLOps</h3>
+            <p>
+              Hands-on work with Azure, AKS, Docker, Kubernetes, MLflow, CI/CD, and
+              reproducible model deployment pipelines.
+            </p>
+          </article>
+
+          <article class="about-card glass reveal">
+            <div class="card-icon"><i class="fa-solid fa-chart-line"></i></div>
+            <h3>Engineering Mindset</h3>
+            <p>
+              Strong focus on performance, hallucination analysis, model evaluation,
+              industrial constraints, explainability, and production readiness.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section alt-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-tag">Experience</p>
+          <h2>Professional journey</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content glass">
+              <span class="timeline-date">10/2025 - Present</span>
+              <h3>AI-Backend Developer Intern</h3>
+              <h4>Calvergy UA • Aachen, Germany</h4>
+              <p>
+                Building LLM-driven backend services with Python, FastAPI, Java-compatible
+                interfaces, RAG pipelines, embeddings, reranking, and evaluation workflows.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content glass">
+              <span class="timeline-date">11/2024 - 02/2025</span>
+              <h3>DevOps & Machine Learning Intern</h3>
+              <h4>Deeptronics GmbH • Lauf, Germany</h4>
+              <p>
+                Worked on preprocessing and chunking pipelines for LLM-ready data, CI/CD
+                workflows, Docker, Kubernetes, and MLflow-based model lifecycle support.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content glass">
+              <span class="timeline-date">08/2022 - 10/2024</span>
+              <h3>Student Research Assistant in Machine Learning and AI</h3>
+              <h4>Chair of Factory Automation and Production Systems • Nürnberg, Germany</h4>
+              <p>
+                Deployed LLM inference services and agent frameworks on Azure AKS, fine-tuned
+                transformer models, and evaluated latency, scalability, and hallucination behavior.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content glass">
+              <span class="timeline-date">11/2023 - 06/2024</span>
+              <h3>Master’s Thesis - Anomaly Detection in Time Series using ML/DL</h3>
+              <h4>AVL List GmbH • Graz, Austria</h4>
+              <p>
+                Built ETL workflows, addressed class imbalance, and fine-tuned ML/DL models
+                with high prediction accuracy and Simulink-based real-time integration.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content glass">
+              <span class="timeline-date">06/2019 - 03/2021</span>
+              <h3>Junior Data Scientist</h3>
+              <h4>Decision Point Analytics • Delhi, India</h4>
+              <p>
+                Optimized ETL pipelines, built ML models on Amazon SageMaker, and improved
+                data consistency through validation and quality automation.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-tag">Projects</p>
+          <h2>Selected AI work</h2>
+        </div>
+
+        <div class="project-filters reveal">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="llm">LLM</button>
+          <button class="filter-btn" data-filter="mlops">MLOps</button>
+          <button class="filter-btn" data-filter="ml">ML</button>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card glass reveal" data-category="llm mlops">
+            <div class="project-top">
+              <span class="project-badge">Featured</span>
+              <i class="fa-solid fa-comments"></i>
+            </div>
+            <h3>Generative AI Conversational Chatbot</h3>
+            <p>
+              Azure-based chatbot built with LangChain and RAG, using Azure Functions
+              and Azure Machine Learning for inference workflows.
+            </p>
+            <div class="tags">
+              <span>LangChain</span>
+              <span>RAG</span>
+              <span>Azure</span>
+              <span>Azure ML</span>
+            </div>
+            <div class="project-links">
+              <a href="#">Live Demo</a>
+              <a href="#">GitHub</a>
+            </div>
+          </article>
+
+          <article class="project-card glass reveal" data-category="llm mlops">
+            <div class="project-top">
+              <span class="project-badge">Production</span>
+              <i class="fa-solid fa-language"></i>
+            </div>
+            <h3>AI-Powered Multilingual Support Chatbot</h3>
+            <p>
+              Multilingual chatbot using Hugging Face Transformers for intent
+              classification and response generation, deployed with Docker,
+              Kubernetes, Jenkins, and Ray.
+            </p>
+            <div class="tags">
+              <span>Transformers</span>
+              <span>Docker</span>
+              <span>Kubernetes</span>
+              <span>Jenkins</span>
+            </div>
+            <div class="project-links">
+              <a href="#">Case Study</a>
+              <a href="#">GitHub</a>
+            </div>
+          </article>
+
+          <article class="project-card glass reveal" data-category="ml">
+            <div class="project-top">
+              <span class="project-badge">Research</span>
+              <i class="fa-solid fa-wave-square"></i>
+            </div>
+            <h3>Anomaly Detection in Time Series</h3>
+            <p>
+              Thesis work involving ETL design, class imbalance handling, and
+              high-performance ML/DL models for real-time prediction systems.
+            </p>
+            <div class="tags">
+              <span>PyTorch</span>
+              <span>TensorFlow</span>
+              <span>ETL</span>
+              <span>Simulink</span>
+            </div>
+            <div class="project-links">
+              <a href="#">Overview</a>
+              <a href="#">Details</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section alt-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-tag">Skills</p>
+          <h2>Core technical stack</h2>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-box glass reveal">
+            <h3>Programming & Systems</h3>
+            <div class="chips">
+              <span>Python</span>
+              <span>C++</span>
+              <span>Java</span>
+              <span>Linux</span>
+              <span>Git</span>
+              <span>Shell Scripting</span>
+            </div>
+          </article>
+
+          <article class="skill-box glass reveal">
+            <h3>LLMs & NLP</h3>
+            <div class="chips">
+              <span>LLMs</span>
+              <span>Embeddings</span>
+              <span>RAG</span>
+              <span>Vector Databases</span>
+              <span>Prompt Engineering</span>
+              <span>LangChain</span>
+              <span>Hugging Face</span>
+              <span>LLaMA</span>
+              <span>Mistral</span>
+              <span>LoRA</span>
+              <span>QLoRA</span>
+            </div>
+          </article>
+
+          <article class="skill-box glass reveal">
+            <h3>Machine Learning</h3>
+            <div class="chips">
+              <span>PyTorch</span>
+              <span>scikit-learn</span>
+              <span>TensorFlow</span>
+              <span>Model Evaluation</span>
+              <span>Latency Analysis</span>
+              <span>Hallucination Analysis</span>
+              <span>Synthetic Data</span>
+            </div>
+          </article>
+
+          <article class="skill-box glass reveal">
+            <h3>MLOps & Cloud</h3>
+            <div class="chips">
+              <span>Docker</span>
+              <span>Kubernetes</span>
+              <span>CI/CD</span>
+              <span>MLflow</span>
+              <span>Azure</span>
+              <span>Azure ML</span>
+              <span>AKS</span>
+              <span>AWS</span>
+            </div>
+          </article>
+
+          <article class="skill-box glass reveal">
+            <h3>Analytics & Tools</h3>
+            <div class="chips">
+              <span>Pandas</span>
+              <span>NumPy</span>
+              <span>Power BI</span>
+              <span>Grafana</span>
+              <span>Prometheus</span>
+              <span>Jupyter</span>
+              <span>VS Code</span>
+            </div>
+          </article>
+
+          <article class="skill-box glass reveal">
+            <h3>Languages</h3>
+            <div class="chips">
+              <span>English - C1</span>
+              <span>German - B2.1</span>
+              <span>Telugu - Native</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-tag">Education & Certifications</p>
+          <h2>Academic background</h2>
+        </div>
+
+        <div class="edu-grid">
+          <article class="edu-card glass reveal">
+            <h3>M.Sc. in Medical Engineering</h3>
+            <p>Specialization in AI and Data Science</p>
+            <span>Friedrich-Alexander-Universität Erlangen-Nürnberg • 10/2021 - Present</span>
+          </article>
+
+          <article class="edu-card glass reveal">
+            <h3>B.Tech. in Instrumentation Engineering</h3>
+            <p>Sree Vidyanikethan Engineering College</p>
+            <span>09/2015 - 05/2019</span>
+          </article>
+        </div>
+
+        <div class="certifications glass reveal">
+          <h3>Certifications</h3>
+          <div class="chips">
+            <span>Microsoft Azure AI Engineer Associate</span>
+            <span>Microsoft Azure DevOps Engineer Expert (Pursuing)</span>
+            <span>Terraform Associate</span>
+            <span>Snowflake Data Science Workshop</span>
+            <span>Machine Learning Algorithms - Coursera</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="contact-card glass reveal">
+          <p class="section-tag">Contact</p>
+          <h2>Let’s build something impactful</h2>
+          <p>
+            I’m interested in AI engineering, applied LLM systems, backend AI,
+            MLOps, and production-ready machine learning roles.
+          </p>
+
+          <div class="contact-links">
+            <a href="mailto:arunsaikumar.t@gmail.com">
+              <i class="fa-solid fa-envelope"></i>
+              <span>arunsaikumar.t@gmail.com</span>
+            </a>
+            <a href="https://www.linkedin.com/in/arunsaithunga/" target="_blank">
+              <i class="fa-brands fa-linkedin"></i>
+              <span>LinkedIn Profile</span>
+            </a>
+            <a href="https://github.com/ArunSaiThunga" target="_blank" aria-label="GitHub">
+              <i class="fa-brands fa-github"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
+
+  <footer class="footer">
+    <div class="container footer-wrap">
+      <p>© 2026 Arun Sai Thunga. Built for GitHub Pages.</p>
+      <a href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
